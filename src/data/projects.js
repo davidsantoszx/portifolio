@@ -1,4 +1,3 @@
-
 const projects = [
   {
     id: 5,
@@ -17,6 +16,33 @@ const projects = [
     description:
       "Plataforma brasileira de personalização automotiva. Permite selecionar veículos, configurar peças e modificações, visualizar projetos em 3D e estimar custos de personalização.",
     images: [],
+  },
+
+  {
+    id: 6,
+    title: "Lab FortiGate + Active Directory + PKI",
+    category: "sysadmin",
+    tech: [
+      "FortiGate",
+      "Active Directory",
+      "PKI",
+      "VMware",
+      "PNETLab",
+      "VLAN",
+      "Windows Server",
+    ],
+    description:
+      "Laboratório virtual que replica, em escala reduzida, uma arquitetura corporativa com firewall FortiGate, Active Directory, autoridade certificadora interna, segmentação por VLAN e estação ingressada no domínio.",
+    images: [
+      `${import.meta.env.BASE_URL}images/projects/labrede/00-topologia.png`,
+      `${import.meta.env.BASE_URL}images/projects/labrede/01-topologiasimulado.png`,
+      `${import.meta.env.BASE_URL}images/projects/labrede/02-policy-perfis.png`,
+      `${import.meta.env.BASE_URL}images/projects/labrede/03-ad-computers.png`,
+      `${import.meta.env.BASE_URL}images/projects/labrede/04-ipconfig.png`,
+      `${import.meta.env.BASE_URL}images/projects/labrede/05-bloqueio-web.png`,
+      `${import.meta.env.BASE_URL}images/projects/labrede/06-google.jpeg`,
+      `${import.meta.env.BASE_URL}images/projects/labrede/07-log.jpeg`,
+    ],
   },
 
   {

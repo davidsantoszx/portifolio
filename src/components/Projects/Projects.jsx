@@ -1,4 +1,3 @@
-
 import React, { useRef, useState } from "react";
 import { createPortal } from "react-dom";
 
@@ -89,7 +88,6 @@ export default function Projects({
 
             <h2 className="text-3xl md:text-4xl font-bold mt-3">
               Projetos
-              
             </h2>
 
             <p
@@ -468,12 +466,18 @@ export default function Projects({
               flex items-center justify-center p-4"
             onClick={closeModal}
           >
+            {/* BOTÃO X */}
             <button
               type="button"
-              onClick={closeModal}
-              aria-label="Fechar imagem"
-              className="absolute top-6 right-6 text-white
-                hover:opacity-70 transition-opacity"
+              onClick={(event) => {
+                event.stopPropagation();
+                closeModal();
+              }}
+              aria-label="Fechar imagem ampliada"
+              className="absolute top-6 right-6 z-[120]
+                w-10 h-10 flex items-center justify-center
+                text-white hover:opacity-70 transition-opacity
+                cursor-pointer"
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -483,6 +487,8 @@ export default function Projects({
                 fill="none"
                 stroke="currentColor"
                 strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
               >
                 <path d="M18 6 6 18M6 6l12 12" />
               </svg>
@@ -492,32 +498,38 @@ export default function Projects({
               className="relative flex items-center justify-center w-full h-full"
               onClick={(event) => event.stopPropagation()}
             >
+              {/* SETA ESQUERDA */}
               <button
                 type="button"
                 onClick={() => previousImage(modalProject)}
                 aria-label="Imagem anterior"
-                className="absolute left-2 md:left-8 text-white
-                  text-5xl hover:opacity-70"
+                className="absolute left-2 md:left-8 z-[120]
+                  text-white text-5xl hover:opacity-70
+                  cursor-pointer"
               >
                 ‹
               </button>
 
+              {/* IMAGEM */}
               <img
                 src={getProjectImage(modalProject)}
                 alt={`Imagem ampliada de ${modalProject.title}`}
                 className="max-w-[85vw] max-h-[85vh] object-contain"
               />
 
+              {/* SETA DIREITA */}
               <button
                 type="button"
                 onClick={() => nextImage(modalProject)}
                 aria-label="Próxima imagem"
-                className="absolute right-2 md:right-8 text-white
-                  text-5xl hover:opacity-70"
+                className="absolute right-2 md:right-8 z-[120]
+                  text-white text-5xl hover:opacity-70
+                  cursor-pointer"
               >
                 ›
               </button>
 
+              {/* CONTADOR */}
               <span className="absolute bottom-5 text-white/80 text-sm">
                 {currentImage + 1} / {modalProject.images.length}
               </span>

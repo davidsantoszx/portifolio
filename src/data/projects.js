@@ -49,7 +49,6 @@ const projects = [
     id: 4,
     title: "PsiCode Clínica",
     category: "dev",
-    inDevelopment: true,
     tech: [
       "React",
       "TypeScript",
@@ -60,7 +59,19 @@ const projects = [
     ],
     description:
       "Sistema web para gerenciamento de clínica de psicologia, com agendamento de consultas, autenticação, área do paciente e painel administrativo da psicóloga.",
-    images: [],
+    images: [
+            `${import.meta.env.BASE_URL}images/projects/psicode/home.png`,
+            `${import.meta.env.BASE_URL}images/projects/psicode/paciente-dashboard.png`,
+            `${import.meta.env.BASE_URL}images/projects/psicode/agendamento.png`,
+            `${import.meta.env.BASE_URL}images/projects/psicode/pagamento.png`,
+            `${import.meta.env.BASE_URL}images/projects/psicode/psicologa-dashboard.png`,
+            `${import.meta.env.BASE_URL}images/projects/psicode/agenda.png`,
+            `${import.meta.env.BASE_URL}images/projects/psicode/financeiro.png`,
+            `${import.meta.env.BASE_URL}images/projects/psicode/prontuario.png`,
+            `${import.meta.env.BASE_URL}images/projects/psicode/relatorios.png`,
+            `${import.meta.env.BASE_URL}images/projects/psicode/mobile.png`,
+
+    ],
   },
 
   {
